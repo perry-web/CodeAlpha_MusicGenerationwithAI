@@ -1,0 +1,51 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Model checkpoints and large data
+*.h5
+*.keras
+*.pkl
+*.npy
+*.npz
+*.ckpt
+*.log
+
+# MIDI outputs
+outputs/*.mid
+
+# Dataset and temporary files
+data/
+*.csv
+*.json
+*.txt
+
+# IDE and editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# TensorFlow logs
+logs/
+tensorboard/
